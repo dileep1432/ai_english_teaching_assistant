@@ -46,7 +46,7 @@
             <div class="avatar-picker">
               <div class="section-label">
                 <span>Choose your conversation partner</span>
-                <span class="quiet-label">3 voices</span>
+                <span class="quiet-label">7 voices</span>
               </div>
               <div class="avatar-list" role="group" aria-label="Choose a conversation partner">
                 <button class="avatar-option selected" data-avatar="Emma" aria-pressed="true">
@@ -64,6 +64,26 @@
                   <span class="avatar-option-copy"><strong>Maya</strong><small>Indian · Energetic &amp; friendly</small></span>
                   <span class="selection-check" aria-hidden="true">✓</span>
                 </button>
+                <button class="avatar-option" data-avatar="Sofia" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1488426862026-3ee34a7d66df?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Sofia</strong><small>British · Thoughtful &amp; warm</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+                <button class="avatar-option" data-avatar="Priya" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1531123897727-8f129e1688ce?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Priya</strong><small>Indian · Calm &amp; curious</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+                <button class="avatar-option" data-avatar="Olivia" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Olivia</strong><small>American · Bright &amp; easygoing</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+                <button class="avatar-option" data-avatar="Aisha" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Aisha</strong><small>American · Patient &amp; encouraging</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
               </div>
             </div>
 
@@ -77,7 +97,7 @@
                 <button data-dialog="roleplay-dialog"><span class="option-icon roleplay-icon">↗</span> Try a roleplay</button>
               </div>
             </div>
-            <p class="home-footnote"><span class="lock-icon" aria-hidden="true">⌑</span> Your conversations are private, always.</p>
+            <p class="home-footnote"><span class="lock-icon" aria-hidden="true">⌑</span> Your AI runs on this computer. Your words stay here.</p>
           </div>
 
           <div class="home-visual" aria-label="Your conversation partner">
@@ -108,8 +128,20 @@
               </div>
               <div class="voice-rings" aria-hidden="true"><span></span><span></span><span></span></div>
             </div>
+            <div class="assistant-identity"><strong class="conversation-assistant-name">Emma</strong><span class="conversation-assistant-accent">American English</span></div>
             <p class="conversation-status" aria-live="polite">Ready when you are</p>
-            <p class="conversation-prompt">Take your time. There’s no perfect way to say it.</p>
+            <p class="conversation-prompt">Your local AI conversation partner is ready.</p>
+            <div class="conversation-transcript" id="conversation-transcript" role="log" aria-live="polite" aria-relevant="additions text" aria-label="Conversation transcript">
+              <p class="transcript-empty">Your conversation will appear here.</p>
+            </div>
+            <form class="message-composer" id="message-form">
+              <label class="sr-only" for="message-input">Type a message</label>
+              <input id="message-input" name="message" type="text" maxlength="4000" autocomplete="off" placeholder="Or type a message..." />
+              <button type="submit" class="send-message" aria-label="Send message">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15m-6-6 6 6-6 6"></path></svg>
+              </button>
+            </form>
+            <p class="local-status" aria-live="polite">Local model · Ollama</p>
             <div class="caption-line" aria-live="polite" hidden></div>
           </div>
           <div class="conversation-controls">
