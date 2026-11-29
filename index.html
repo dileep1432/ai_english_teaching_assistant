@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f8f8f6" />
+    <meta
+      name="description"
+      content="A calm, personal space to practise speaking English through conversation."
+    />
+    <title>morrow — Speak naturally</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;450;500;550;600;650;700&family=Manrope:wght@400;500;600;650;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="morrow home" data-page-link="home">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span></span>
+          <span>morrow</span>
+        </a>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-page-link="home">Conversation</button>
+          <button class="nav-link" data-page-link="practice">Practice</button>
+          <button class="nav-link" data-page-link="roleplay">Roleplay</button>
+          <button class="nav-link" data-page-link="progress">Progress</button>
+        </nav>
+        <button class="settings-link" data-page-link="settings" aria-label="Settings">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.7 1.7 0 0 0 .34 1.88l.06.06-1.6 2.77-.08-.02a1.7 1.7 0 0 0-1.75.62l-.05.07h-3.2l-.02-.08a1.7 1.7 0 0 0-1.25-1.26l-.08-.02-2.77 1.6-.06-.06a1.7 1.7 0 0 0-1.88-.34l-.08.03-1.6-2.77.06-.06A1.7 1.7 0 0 0 5.8 15l-.03-.08v-3.2l.08-.02A1.7 1.7 0 0 0 7.1 10.4l.02-.08-1.6-2.77.06-.06a1.7 1.7 0 0 0 .34-1.88l-.03-.08 2.77-1.6.06.06a1.7 1.7 0 0 0 1.88.34l.08-.03h3.2l.02.08a1.7 1.7 0 0 0 1.25 1.26l.08.02 2.77-1.6.06.06a1.7 1.7 0 0 0 1.88.34l.08-.03 1.6 2.77-.06.06a1.7 1.7 0 0 0-.34 1.88l.03.08v3.2l-.08.02A1.7 1.7 0 0 0 19.4 15Z"></path></svg>
+        </button>
+      </header>
+
+      <main>
+        <section class="page home-page active" id="page-home" aria-labelledby="home-title">
+          <div class="home-copy">
+            <p class="eyebrow"><span class="eyebrow-dot"></span> A little time for you</p>
+            <h1 id="home-title">Let’s talk<br />in English.</h1>
+            <p class="hero-description">Relax, speak naturally, and improve one conversation at a time.</p>
+
+            <div class="avatar-picker">
+              <div class="section-label">
+                <span>Choose your conversation partner</span>
+                <span class="quiet-label">3 voices</span>
+              </div>
+              <div class="avatar-list" role="group" aria-label="Choose a conversation partner">
+                <button class="avatar-option selected" data-avatar="Emma" aria-pressed="true">
+                  <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Emma</strong><small>American · Friendly &amp; relaxed</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+                <button class="avatar-option" data-avatar="Daniel" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Daniel</strong><small>British · Calm &amp; professional</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+                <button class="avatar-option" data-avatar="Maya" aria-pressed="false">
+                  <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&amp;fit=crop&amp;w=100&amp;h=100&amp;q=85" alt="" />
+                  <span class="avatar-option-copy"><strong>Maya</strong><small>Indian · Energetic &amp; friendly</small></span>
+                  <span class="selection-check" aria-hidden="true">✓</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="start-actions">
+              <button class="button button-primary button-start" data-start>
+                Start conversation
+                <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4 10h11m-4-4 4 4-4 4"></path></svg>
+              </button>
+              <div class="quick-options" aria-label="Conversation options">
+                <button data-dialog="topic-dialog"><span class="option-icon">＋</span> Choose a topic</button>
+                <button data-dialog="roleplay-dialog"><span class="option-icon roleplay-icon">↗</span> Try a roleplay</button>
+              </div>
+            </div>
+            <p class="home-footnote"><span class="lock-icon" aria-hidden="true">⌑</span> Your conversations are private, always.</p>
+          </div>
+
+          <div class="home-visual" aria-label="Your conversation partner">
+            <div class="portrait-glow"></div>
+            <div class="hero-portrait">
+              <img class="main-avatar-image" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=960&amp;h=1120&amp;q=90" alt="Emma, your friendly English conversation partner" />
+              <div class="portrait-caption">
+                <span class="caption-live-dot"></span>
+                <span><strong class="portrait-name">Emma</strong><small>Here whenever you’re ready</small></span>
+                <span class="caption-sound" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span>
+              </div>
+            </div>
+            <div class="visual-note"><span class="note-sparkle">✳</span> No lessons. Just good conversation.</div>
+          </div>
+        </section>
+
+        <section class="page conversation-page" id="page-conversation" aria-label="Conversation">
+          <div class="conversation-top">
+            <button class="back-button" data-end aria-label="End conversation and return home"><span aria-hidden="true">←</span> <span>Leave conversation</span></button>
+            <div class="session-topic"><span class="session-dot"></span><span class="topic-name">Free conversation</span></div>
+            <span class="session-clock" aria-label="Conversation duration">00:00</span>
+          </div>
+          <div class="conversation-stage">
+            <div class="conversation-avatar-wrap">
+              <div class="conversation-aura"></div>
+              <div class="conversation-avatar">
+                <img class="main-avatar-image" src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&amp;fit=crop&amp;w=800&amp;h=900&amp;q=90" alt="" />
+              </div>
+              <div class="voice-rings" aria-hidden="true"><span></span><span></span><span></span></div>
+            </div>
+            <p class="conversation-status" aria-live="polite">Ready when you are</p>
+            <p class="conversation-prompt">Take your time. There’s no perfect way to say it.</p>
+            <div class="caption-line" aria-live="polite" hidden></div>
+          </div>
+          <div class="conversation-controls">
+            <div class="control-side">
+              <button class="round-control" data-toggle="captions" aria-pressed="false" aria-label="Toggle captions">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6.5A2.5 2.5 0 0 1 6.5 4h11A2.5 2.5 0 0 1 20 6.5v7a2.5 2.5 0 0 1-2.5 2.5H10l-4.5 4v-4.2A2.5 2.5 0 0 1 4 13.5Z"></path><path d="M8 9h3m2 0h3m-8 3h2m2 0h4"></path></svg>
+                <span>Captions</span>
+              </button>
+              <button class="round-control corrections-control" data-toggle="corrections" aria-pressed="false" aria-label="Open English corrections">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5.5A1.5 1.5 0 0 1 5.5 4h13A1.5 1.5 0 0 1 20 5.5v10a1.5 1.5 0 0 1-1.5 1.5H11l-4.5 3v-3H5.5A1.5 1.5 0 0 1 4 15.5Z"></path><path d="m8 10 2 2 5-5"></path></svg>
+                <span>Corrections</span><span class="correction-indicator"></span>
+              </button>
+            </div>
+            <div class="mic-control-wrap">
+              <button class="mic-button" data-toggle="mic" aria-label="Start speaking" aria-pressed="false">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="12" rx="3"></rect><path d="M5 11a7 7 0 0 0 14 0m-7 7v3m-4 0h8"></path></svg>
+              </button>
+              <span class="mic-hint">Tap to speak</span>
+            </div>
+            <div class="control-side control-side-right">
+              <button class="round-control mute-control" data-toggle="mute" aria-pressed="false" aria-label="Mute conversation partner">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4Z"></path><path d="M15.5 8.5a5 5 0 0 1 0 7m3-10a9 9 0 0 1 0 13"></path></svg>
+                <span>Mute</span>
+              </button>
+              <button class="end-button" data-end><span class="end-icon" aria-hidden="true">×</span><span>End</span></button>
+            </div>
+          </div>
+        </section>
+
+        <aside class="correction-panel" aria-label="English corrections" aria-hidden="true">
+          <div class="panel-grabber"></div>
+          <div class="panel-heading">
+            <div><p class="eyebrow">A small suggestion</p><h2>A more natural way</h2></div>
+            <button class="close-panel" data-toggle="corrections" aria-label="Close corrections">×</button>
+          </div>
+          <div class="correction-content">
+            <p class="correction-label">You said</p>
+            <p class="correction-original">“I am going to office.”</p>
+            <div class="correction-rule"></div>
+            <p class="correction-label">A more natural way</p>
+            <p class="correction-natural">“I’m going to the office.”</p>
+            <p class="correction-explanation">We usually say <em>the office</em> when talking about a particular workplace or destination.</p>
+            <div class="alternative-line"><span>Or simply</span><strong>“I’m heading to the office.”</strong></div>
+            <button class="pronunciation-button" data-pronunciation><span aria-hidden="true">▶</span> Hear the pronunciation</button>
+            <p class="pronunciation-note" aria-live="polite"></p>
+          </div>
+          <p class="panel-reassurance"><span aria-hidden="true">✳</span> Just a gentle nudge. Keep the conversation flowing.</p>
+        </aside>
+        <div class="panel-backdrop" data-toggle="corrections"></div>
+
+        <section class="page content-page" id="page-progress" aria-labelledby="progress-title">
+          <div class="content-heading">
+            <p class="eyebrow">Your journey, at your pace</p>
+            <h1 id="progress-title">A little better,<br />every conversation.</h1>
+            <p class="hero-description">A quiet look at how far you’ve come.</p>
+          </div>
+          <div class="progress-layout">
+            <div class="progress-main">
+              <div class="progress-topline"><span>Speaking time</span><span class="progress-period">Last 7 days <span aria-hidden="true">⌄</span></span></div>
+              <div class="speaking-total">2h 40m <span>+ 18% this week</span></div>
+              <div class="chart" role="img" aria-label="Speaking time chart, increasing gently over the last seven days">
+                <div class="chart-grid"><span>60m</span><span>40m</span><span>20m</span><span>0</span></div>
+                <div class="chart-bars">
+                  <div class="chart-day"><i style="--height:32%"></i><span>Mon</span></div>
+                  <div class="chart-day"><i style="--height:52%"></i><span>Tue</span></div>
+                  <div class="chart-day"><i style="--height:44%"></i><span>Wed</span></div>
+                  <div class="chart-day"><i style="--height:72%"></i><span>Thu</span></div>
+                  <div class="chart-day"><i style="--height:56%"></i><span>Fri</span></div>
+                  <div class="chart-day"><i style="--height:92%"></i><span>Sat</span></div>
+                  <div class="chart-day"><i class="today-bar" style="--height:64%"></i><span>Sun</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="progress-side">
+              <div class="stat-row"><span class="stat-icon">◷</span><span><small>Conversations</small><strong>12 <em>this week</em></strong></span></div>
+              <div class="stat-row"><span class="stat-icon">Aa</span><span><small>New vocabulary</small><strong>28 <em>words noticed</em></strong></span></div>
+              <div class="stat-row"><span class="stat-icon">↗</span><span><small>Speaking confidence</small><strong>Growing <em>steadily</em></strong></span></div>
+            </div>
+          </div>
+          <div class="insight-strip"><span class="insight-mark">✳</span><div><small>A pattern we noticed</small><p>You’re speaking for longer without pausing to search for words. That’s real progress.</p></div><span class="insight-arrow">↗</span></div>
+          <p class="sample-note">Progress shown is a sample preview.</p>
+        </section>
+
+        <section class="page content-page simple-page" id="page-practice" aria-labelledby="practice-title">
+          <div class="content-heading">
+            <p class="eyebrow">A little intention goes a long way</p>
+            <h1 id="practice-title">What would you<br />like to practise?</h1>
+            <p class="hero-description">Pick a focus, or just start talking. We’ll take it from there.</p>
+          </div>
+          <div class="practice-list">
+            <button data-practice="Everyday conversation"><span class="practice-number">01</span><span><strong>Everyday conversation</strong><small>Feel more at ease in the little moments</small></span><span class="practice-arrow">↗</span></button>
+            <button data-practice="Speaking with confidence"><span class="practice-number">02</span><span><strong>Speaking with confidence</strong><small>Find your words without overthinking</small></span><span class="practice-arrow">↗</span></button>
+            <button data-practice="Clearer pronunciation"><span class="practice-number">03</span><span><strong>Clearer pronunciation</strong><small>Be understood, and feel good about it</small></span><span class="practice-arrow">↗</span></button>
+            <button data-practice="Work &amp; professional English"><span class="practice-number">04</span><span><strong>Work &amp; professional English</strong><small>Bring your best self to the conversation</small></span><span class="practice-arrow">↗</span></button>
+          </div>
+          <button class="button button-primary practice-start" data-start>Start a conversation <span aria-hidden="true">→</span></button>
+        </section>
+
+        <section class="page content-page simple-page" id="page-roleplay" aria-labelledby="roleplay-title">
+          <div class="content-heading">
+            <p class="eyebrow">A safe space to try</p>
+            <h1 id="roleplay-title">Practise the<br />moments that matter.</h1>
+            <p class="hero-description">Try out a real-life situation, with someone in your corner.</p>
+          </div>
+          <div class="roleplay-list">
+            <button data-roleplay="Ordering at a café"><span class="roleplay-emoji">☕</span><span><strong>Ordering at a café</strong><small>Easy · Everyday life</small></span><span class="practice-arrow">↗</span></button>
+            <button data-roleplay="Meeting someone new"><span class="roleplay-emoji">✳</span><span><strong>Meeting someone new</strong><small>Easy · Small talk</small></span><span class="practice-arrow">↗</span></button>
+            <button data-roleplay="A job interview"><span class="roleplay-emoji">⌑</span><span><strong>A job interview</strong><small>Focused · Work</small></span><span class="practice-arrow">↗</span></button>
+          </div>
+        </section>
+
+        <section class="page content-page simple-page settings-page" id="page-settings" aria-labelledby="settings-title">
+          <div class="content-heading">
+            <p class="eyebrow">Make this space yours</p>
+            <h1 id="settings-title">Your preferences.</h1>
+            <p class="hero-description">A few little things to make every conversation feel right.</p>
+          </div>
+          <div class="settings-list">
+            <div class="setting-row"><span><strong>Gentle corrections</strong><small>Offer a suggestion now and then, without interrupting.</small></span><button class="switch is-on" role="switch" aria-checked="true" aria-label="Gentle corrections"><span></span></button></div>
+            <div class="setting-row"><span><strong>Show captions</strong><small>Read along as your conversation partner speaks.</small></span><button class="switch" role="switch" aria-checked="false" aria-label="Show captions"><span></span></button></div>
+            <div class="setting-row"><span><strong>Daily reminder</strong><small>A soft nudge to make a little time for English.</small></span><button class="switch is-on" role="switch" aria-checked="true" aria-label="Daily reminder"><span></span></button></div>
+            <div class="setting-row"><span><strong>Appearance</strong><small>Choose the feeling of your space.</small></span><button class="appearance-button" data-theme>Light <span aria-hidden="true">⌄</span></button></div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer"><span>morrow <span class="footer-divider">·</span> A little better, every day.</span><span>Made for real conversations.</span></footer>
+    </div>
+
+    <dialog class="choice-dialog" id="topic-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="close-panel" aria-label="Close">×</button></form>
+      <p class="eyebrow">A place to begin</p><h2>What’s on your mind?</h2><p class="dialog-description">Choose a conversation starter, or leave it open.</p>
+      <div class="topic-options">
+        <button data-topic="A recent trip">A recent trip <span>↗</span></button>
+        <button data-topic="Plans for the weekend">Plans for the weekend <span>↗</span></button>
+        <button data-topic="Something you love">Something you love <span>↗</span></button>
+        <button data-topic="Free conversation">Surprise me <span>↗</span></button>
+      </div>
+    </dialog>
+
+    <dialog class="choice-dialog" id="roleplay-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="close-panel" aria-label="Close">×</button></form>
+      <p class="eyebrow">A safe space to try</p><h2>Where shall we go?</h2><p class="dialog-description">Pick a little scene to practise together.</p>
+      <div class="topic-options">
+        <button data-roleplay="Ordering at a café">Ordering at a café <span>↗</span></button>
+        <button data-roleplay="Meeting someone new">Meeting someone new <span>↗</span></button>
+        <button data-roleplay="A job interview">A job interview <span>↗</span></button>
+      </div>
+    </dialog>
+  </body>
+</html>
